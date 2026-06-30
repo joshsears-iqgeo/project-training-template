@@ -1,0 +1,20 @@
+# Edit backup files etc
+*.pyc
+*.py.bak
+*~
+.DS_Store
+.env
+node_modules
+#files from platform that should be ignored (show as changed because of www-data ownership)
+/__init__.py
+/jsconfig.json
+/tsconfig.core.json
+/native/*
+
+# START SECTION Product modules
+/comms
+/dev_tools
+# END SECTION
+
+# START CUSTOM SECTION
+# END CUSTOM SECTION

@@ -1,0 +1,82 @@
+services:
+    postgis:
+        extends:
+            file: ../docker-compose.yml
+            service: postgis
+        container_name: postgis
+        networks:
+            - iqgeo-network
+
+    keycloak:
+        extends:
+            file: ../docker-compose.yml
+            service: keycloak
+        container_name: keycloak
+        environment:
+            KC_HOSTNAME_PORT: ${KEYCLOAK_PORT:-8081}
+            KC_HTTP_PORT: ${KEYCLOAK_PORT:-8081}
+            IQGEO_DOMAIN: http://${IQGEO_HOST:-localhost:8080}
+        ports:
+            - ${KC_HTTPS_PORT:-8443}:${KC_HTTPS_PORT:-8443}
+            - ${KEYCLOAK_PORT:-8081}:${KEYCLOAK_PORT:-8081}
+        networks:
+            iqgeo-network:
+                aliases:
+                    - keycloak.local
+
+    redis:
+        extends:
+            file: ../docker-compose.yml
+            service: redis
+        container_name: redis
+        networks:
+            - iqgeo-network
+
+    pgadmin:
+        extends:
+            file: ../docker-compose.yml
+            service: pgadmin
+        container_name: pgadmin
+        networks:
+            - iqgeo-network
+
+    rq-dashboard:
+        extends:
+            file: ../docker-compose.yml
+            service: rq-dashboard
+        container_name: rq-dashboard
+        networks:
+            - iqgeo-network
+
+
+    openbao:
+        extends:
+            file: ../docker-compose.yml
+            service: openbao
+        container_name: openbao
+        networks:
+            - iqgeo-network
+
+    centrifugo:
+        extends:
+            file: ../docker-compose.yml
+            service: centrifugo
+        container_name: centrifugo
+        networks:
+            - iqgeo-network
+
+    # START CUSTOM SECTION
+    # END CUSTOM SECTION
+
+volumes:
+    pgdata:
+        name: ${PROJ_PREFIX:-myproj}_pgdata
+    pgadmin-data:
+        name: ${PROJ_PREFIX:-myproj}_pgadmin_data
+    # START CUSTOM SECTION
+    # END CUSTOM SECTION
+
+networks:
+    iqgeo-network:
+        name: ${NETWORK_NAME:-iqgeo-network}
+        external: false

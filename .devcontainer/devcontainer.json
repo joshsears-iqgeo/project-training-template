@@ -1,0 +1,25 @@
+{
+    "name": "IQGeo Project Template",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "iqgeo",
+    "runServices": ["iqgeo", "rq-dashboard", "pgadmin"],
+    "workspaceFolder": "/opt/iqgeo/platform/WebApps/myworldapp/modules",
+    "shutdownAction": "stopCompose",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "editor.formatOnSave": true
+            },
+            "extensions": [
+                "ms-python.python",
+                "esbenp.prettier-vscode",
+                "dbaeumer.vscode-eslint",
+                "eamodio.gitlens",
+                "IQGeo.iqgeo-utils-vscode"
+            ]
+        }
+    },
+    "remoteUser": "iqgeo",
+    "containerUser": "www-data",
+    "postStartCommand": "git config --global --add safe.directory /opt/iqgeo/platform/WebApps/myworldapp/modules && myw_product fetch node_modules && myw_product watch applications_dev --debug"
+}
