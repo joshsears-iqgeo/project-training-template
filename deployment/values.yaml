@@ -2,7 +2,7 @@ global:
   # domain where the IQGeo solution will be hosted
   dnsZone: example.iqgeo.cloud
   # Short project name. Used in image repository names (e.g., iqgeo-{imagePrefix}-appserver). Set by project template tool.
-  imagePrefix: myproj
+  imagePrefix: josh
   db:
     name: iqgeo-uat
     host: mydb.abcdefghijkl.us-west-2.rds.amazonaws.com

@@ -19,7 +19,7 @@ fi
 
 # Set PROJ_PREFIX to default if not set
 if [ -z "$PROJ_PREFIX" ]; then
-    PROJ_PREFIX="myproj"
+    PROJ_PREFIX="josh"
     echo "Using default PROJ_PREFIX: $PROJ_PREFIX"
 fi
 

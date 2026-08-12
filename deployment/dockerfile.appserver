@@ -2,7 +2,7 @@ ARG PRODUCT_REGISTRY=harbor.delivery.iqgeo.cloud
 ARG PRODUCT_REPOSITORY_PREFIX=releases_
 ARG PROJECT_REGISTRY=harbor.delivery.iqgeo.cloud
 ARG PROJECT_REPOSITORY=myproject
-ARG BUILD_IMAGE=${PROJECT_REGISTRY}/${PROJECT_REPOSITORY}/iqgeo-myproj-build
+ARG BUILD_IMAGE=${PROJECT_REGISTRY}/${PROJECT_REPOSITORY}/iqgeo-josh-build
 
 FROM ${BUILD_IMAGE} AS iqgeo_builder
 
@@ -30,8 +30,10 @@ USER root
 COPY --chown=www-data:www-data --from=iqgeo_builder /opt/iqgeo/platform/Externals/lib/python${PY_VERSION:-3.10}/site-packages /opt/iqgeo/platform/Externals/lib/python${PY_VERSION:-3.10}/site-packages
 
 # START SECTION Copy modules  - if you edit these lines manually note that your change will get lost if you run the IQGeo Project Update tool
-COPY --chown=www-data:www-data --from=iqgeo_builder ${MODULES}/custom/ ${MODULES}/custom/
 COPY --chown=www-data:www-data --from=iqgeo_builder ${MODULES}/comms/ ${MODULES}/comms/
+COPY --chown=www-data:www-data --from=iqgeo_builder ${MODULES}/comms_inside_plant/ ${MODULES}/comms_inside_plant/
+COPY --chown=www-data:www-data --from=iqgeo_builder ${MODULES}/construction_print/ ${MODULES}/construction_print/
+COPY --chown=www-data:www-data --from=iqgeo_builder ${MODULES}/custom/ ${MODULES}/custom/
 # END SECTION
 
 # START CUSTOM SECTION

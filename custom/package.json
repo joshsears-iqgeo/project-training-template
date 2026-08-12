@@ -1,0 +1,14 @@
+{
+    "name": "custom",
+    "version": "1.0.0",
+    "description": "Network Manager Telecom Custom",
+    "main": "index.js",
+    "license": "ISC",
+    "dependencies": {
+        "dijkstrajs": "^1.0.2",
+        "jsts": "^1.6.2",
+        "jspdf": "^1.5.3",
+        "jspdf-autotable": "^3.5.6",
+        "d3-svg-annotation": "github:IQGeo/d3-annotation#v2.5.0"
+    }
+}

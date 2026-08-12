@@ -1,5 +1,5 @@
 {
-    "name": "Project for customer MyProject (Remote)",
+    "name": "Project for self learning (Remote)",
     "dockerComposeFile": "docker-compose.yml",
     "service": "iqgeo",
     "runServices": ["iqgeo"],

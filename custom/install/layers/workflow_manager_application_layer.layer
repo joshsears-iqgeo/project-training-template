@@ -1,0 +1,100 @@
+{
+   "name": "Workflow Manager Application Layer",
+   "display_name": "Workflow Manager Application Layer",
+   "category": "overlay",
+   "code": "tt",
+   "description": "Shows all Workflow Manager features",
+   "datasource": "myworld",
+   "spec": {
+      "isStatic": false,
+      "extraOptions": {
+         "visible": false
+      },
+      "nativeAppVector": null,
+      "nativeAppMode": "switchable",
+      "rendering": "vector",
+      "jsClass": "",
+      "render_order_point_offset": null,
+      "useImageCanvas": true
+   },
+   "transparency": 0,
+   "min_scale": 10,
+   "max_scale": 30,
+   "feature_types": [
+      {
+         "name": "mywwfm_milestone",
+         "field_name": "boundary",
+         "line_style": "green:2:solid",
+         "fill_style": "green:40"
+      },
+      {
+         "name": "mywwfm_project",
+         "field_name": "boundary",
+         "line_style": "green:2:solid",
+         "fill_style": "green:40"
+      },
+      {
+         "name": "mywwfm_project_group_junction"
+      },
+      {
+         "name": "mywwfm_project_history"
+      },
+      {
+         "name": "mywwfm_project_template"
+      },
+      {
+         "name": "mywwfm_sub_ticket",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      },
+      {
+         "name": "mywwfm_template_ticket",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      },
+      {
+         "name": "mywwfm_ticket",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      },
+      {
+         "name": "mywwfm_ticket_archive",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      },
+      {
+         "name": "mywwfm_ticket_group_junction"
+      },
+      {
+         "name": "mywwfm_ticket_group_junction_archive"
+      },
+      {
+         "name": "mywwfm_ticket_history"
+      },
+      {
+         "name": "mywwfm_ticket_hours",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      },
+      {
+         "name": "mywwfm_ticket_rate_code",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      },
+      {
+         "name": "mywwfm_ticket_rate_code_archive",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      },
+      {
+         "name": "mywwfm_ticket_status_change_log",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      },
+      {
+         "name": "mywwfm_ticket_status_change_log_archive",
+         "field_name": "location",
+         "point_style": "circle:green:4:green"
+      }
+   ]
+}

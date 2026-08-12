@@ -1,0 +1,329 @@
+[
+   {
+      "name": "custom.construction_anno",
+      "type": "JSON",
+      "server_only": false,
+      "value": {
+         "enabled": true,
+         "max": 1000,
+         "layerName": "custom_work_point_labels",
+         "layerNames": [
+            "custom_work_point_copper",
+            "custom_work_point_copper_equipment",
+            "custom_work_point_fiber",
+            "custom_work_point_fiber_equipment",
+            "custom_work_point_structure"
+         ],
+         "offsetDistance": 2,
+         "offsetAngle": 45,
+         "units": "meters",
+         "useOffsetGeom": false,
+         "leaderLineHexColor": "#000000",
+         "leaderLineWidthPixels": 2,
+         "textLabelCharacterLimit": 40,
+         "defaultTextColor": "#000000",
+         "statusColors": {
+            "PDA": "#38A800",
+            "PDR": "#38A800",
+            "PEAB": "#00FF00",
+            "PABD": "#FF0000",
+            "PLR": "#FF0000",
+            "PLA": "#FF0000"
+         },
+         "locDiffColor": "#FF0000",
+         "labelStyle": {
+            "default": {
+               "title": {
+                  "touchScreen": {
+                     "fontSizePixels": 16,
+                     "fontFamily": "sans-serif",
+                     "fontWeight": "bold"
+                  },
+                  "nonTouchScreen": {
+                     "fontSizePixels": 14,
+                     "fontFamily": "sans-serif",
+                     "fontWeight": "bold"
+                  }
+               },
+               "body": {
+                  "touchScreen": {
+                     "fontSizePixels": 14,
+                     "fontFamily": "sans-serif"
+                  },
+                  "nonTouchScreen": {
+                     "fontSizePixels": 12,
+                     "fontFamily": "sans-serif"
+                  }
+               }
+            },
+            "mywcom_fiber_segment": {
+               "title": {
+                  "touchScreen": {
+                     "fontSizePixels": 14,
+                     "fontFamily": "sans-serif",
+                     "fontWeight": "bold"
+                  },
+                  "nonTouchScreen": {
+                     "fontSizePixels": 12,
+                     "fontFamily": "sans-serif",
+                     "fontWeight": "bold"
+                  }
+               },
+               "body": {
+                  "touchScreen": {
+                     "fontSize": 14,
+                     "fontFamily": "sans-serif"
+                  },
+                  "nonTouchScreen": {
+                     "fontSizePixels": 12,
+                     "fontFamily": "sans-serif"
+                  }
+               }
+            }
+         },
+         "features": {
+            "mywcom_fiber_segment": {
+               "layer": "custom_work_point_fiber",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc",
+                  "\n",
+                  "construction_label2"
+               ],
+               "loc_side": null
+            },
+            "mywcom_copper_segment": {
+               "layer": "custom_work_point_copper",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc",
+                  "\n",
+                  "construction_label2"
+               ],
+               "loc_side": null
+            },
+            "mywcom_coax_segment": {
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": null
+            },
+            "building": {
+               "layer": "custom_work_point_structure",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "st_clli_cd",
+               "body_fields": [],
+               "loc_side": null
+            },
+            "st_struct_pedestal": {
+               "layer": "custom_work_point_structure",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "specification",
+               "body_fields": [
+                  "st_trmnl_id"
+               ],
+               "loc_side": null
+            },
+            "st_struct_vault": {
+               "layer": "custom_work_point_structure",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [],
+               "loc_side": null
+            },
+            "copper_transformer": {
+               "layer": "custom_work_point_copper_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [],
+               "loc_side": null
+            },
+            "st_equip_fdh": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "specification",
+               "body_fields": [
+                  "st_clli_cd"
+               ],
+               "loc_side": null
+            },
+            "copper_capacitor": {
+               "layer": "custom_work_point_copper_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "specification",
+               "body_fields": [
+                  "construction_label",
+                  "\n",
+                  "loc"
+               ],
+               "loc_side": null
+            },
+            "st_equip_copper_cross_connect_terminal": {
+               "layer": "custom_work_point_copper_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [],
+               "loc_side": null
+            },
+            "st_equip_fdf": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [],
+               "loc_side": null
+            },
+            "st_equip_frame": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [],
+               "loc_side": null
+            },
+            "isp_fdh": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [],
+               "loc_side": null
+            },
+            "st_isp_route": {
+               "layer": "custom_work_point_structure",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [],
+               "loc_side": null
+            },
+            "st_equip_copper_protector": {
+               "layer": "custom_work_point_copper_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "copper_load_coil": {
+               "layer": "custom_work_point_copper_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "copper_repeater": {
+               "layer": "custom_work_point_copper_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "st_equip_fdt": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "st_equip_fip": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "specification",
+               "body_fields": [
+                  "st_clli_cd",
+                  "\n",
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "fiber_mst": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "specification",
+               "body_fields": [
+                  "st_trmnl_id",
+                  "\n",
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "st_equip_fsb": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "out"
+            },
+            "copper_nid": {
+               "layer": "custom_work_point_copper_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "st_equip_ready_access_terminal": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "st_equip_sot": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "in"
+            },
+            "st_equipment_tether_only": {
+               "layer": "custom_work_point_fiber_equipment",
+               "min_zoom": null,
+               "max_zoom": null,
+               "title_field": "construction_label",
+               "body_fields": [
+                  "loc"
+               ],
+               "loc_side": "in"
+            }
+         }
+      }
+   }
+]

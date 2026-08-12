@@ -1,14 +1,14 @@
 {
-    "name": "my_project",
+    "name": "josh test",
     // Dev Container display name
-    "display_name": "Project for customer MyProject",
+    "display_name": "Project for self learning",
     // Prefix to use in container names and Docker compose
-    "prefix": "myproj",
+    "prefix": "josh",
     // The name of the database to use. (Should be different from "iqgeo" so myw_db can drop it - uses iqgeo user for connection)
     "db_name": "myproj",
     "platform": {
         // The version of the IQGeo platform to use. Options are 7.0, and above
-        "version": "7.4",
+        "version": "7.5",
 
         // Dependency Options: ["memcached", "redis", "ldap", "saml", "oidc"]
         // Please refer to the platform `Install & Configuration Guide` for more information regarding these dependencies.
@@ -32,13 +32,30 @@
         // {boolean} [devOnly=false]: if true, the module is only included in the development environment. e.g. a dev database module
         // {string}  [devSrc]: (product modules only) relative path to the source code for the module in the development environment
         // {boolean} [dbInit]: (default true for product modules) if false, skips creating a schema initialisation step in the 600_init_db.sh script
+        // {
+        //     // remove this entry if the repository does not contain a 'custom` module
+        //     "name": "custom"
+        // },
+        {
+            "name": "comms",
+            "version": "3.6"
+        },
+        {
+            "name": "comms_inside_plant",
+            "version": "3.6"
+        },
+        {
+            "name": "construction_print",
+            "version": "1.0.2"
+        },
         {
             // remove this entry if the repository does not contain a 'custom` module
             "name": "custom"
         },
         {
-            "name": "comms",
-            "version": "3.5"
+            "name": "comms_dev_db",
+            "devOnly": true,
+            "version":"3.6"
         }
     ],
 

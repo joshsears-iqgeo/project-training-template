@@ -13,4 +13,8 @@ def add_routes(config: "MywRoutingHandler") -> None:
 
     # config.add_route("/modules/custom/trace", "trace_controller", "index")
 
-    pass
+    config.add_route(
+        "/modules/comms_custom_anno/bounds_annos",
+        "comms_custom_anno_controller",
+        "bounds_annos",
+    )

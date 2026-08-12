@@ -1,0 +1,14 @@
+{
+   "name": "work_points",
+   "display_name": "Work Points",
+   "description": "",
+   "thumbnail": "",
+   "exclusive": false,
+   "layers": [
+      "custom_work_point_fiber",
+      "custom_work_point_fiber_equipment",
+      "custom_work_point_copper",
+      "custom_work_point_copper_equipment",
+      "custom_work_point_structure"
+   ]
+}

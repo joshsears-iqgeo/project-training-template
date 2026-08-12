@@ -1,0 +1,21 @@
+{
+   "name": "custom_work_point_copper_equipment",
+   "display_name": "Copper Equipment",
+   "category": "overlay",
+   "code": "cu4",
+   "datasource": "myworld",
+   "spec": {
+      "rendering": "vector",
+      "tileType": "raster",
+      "isStatic": true,
+      "useImageCanvas": true,
+      "nativeAppMode": "switchable",
+      "render_order_point_offset": 0,
+      "jsClass": null,
+      "extraOptions": null
+   },
+   "transparency": 0,
+   "min_scale": 17,
+   "max_scale": 30,
+   "render_order": 0
+}

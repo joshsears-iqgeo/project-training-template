@@ -1,0 +1,22 @@
+{
+   "name": "custom_work_point_fiber",
+   "display_name": "Fiber",
+   "category": "overlay",
+   "code": "cu",
+   "description": "Fiber cables",
+   "datasource": "myworld",
+   "spec": {
+      "rendering": "vector",
+      "tileType": "raster",
+      "isStatic": true,
+      "useImageCanvas": true,
+      "nativeAppMode": "switchable",
+      "render_order_point_offset": 0,
+      "jsClass": null,
+      "extraOptions": null
+   },
+   "transparency": 0,
+   "min_scale": 17,
+   "max_scale": 30,
+   "render_order": 0
+}

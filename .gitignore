@@ -13,6 +13,9 @@ node_modules
 
 # START SECTION Product modules
 /comms
+/comms_inside_plant
+/construction_print
+/comms_dev_db
 /dev_tools
 # END SECTION
 
